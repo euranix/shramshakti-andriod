@@ -10,7 +10,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 
 public class RetrofitClient {
 
-     public static String BASE_URL = "https://shramshakti.euranixcloud.com/aaouVUBvRFkokAdJGGj/";
+     public static String BASE_URL = "https://admin.shramshaktipariwar.org/aaouVUBvRFkokAdJGGj/";
      public static Retrofit retrofit;
      public static Retrofit getRetrofitClient(){
 
