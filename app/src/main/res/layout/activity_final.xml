@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activitys.FinalActivity">
+    <RelativeLayout
+        android:id="@+id/Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginStart="15sp"
+            android:gravity="center"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+        <ImageView
+            android:id="@+id/logout"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:layout_marginEnd="10sp"
+            android:src="@drawable/ic_logout" />
+    </RelativeLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/Toolbar"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="150sp"
+                android:layout_height="150sp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="0sp"
+                android:src="@drawable/logo" />
+
+            <!-- Invoice Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Receipt"
+                android:visibility="visible"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black" />
+
+            <!-- Invoice Date and Number -->
+            <TextView
+                android:id="@+id/date_time_live"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="May 14, 2022 / No.456465"
+                android:textSize="14sp"
+                android:textColor="#999999"
+                android:layout_marginTop="4dp" />
+
+            <!-- Recipient Info -->
+            <TextView
+                android:id="@+id/Receipt_live"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Receipt No: 5214564755858"
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="Member Name :"
+                android:textSize="14sp"
+                android:textColor="@android:color/black" />
+
+            <TextView
+                android:id="@+id/LSO_name_live"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Field Officer Email:"
+                android:textSize="14sp"
+                android:textColor="@android:color/black" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@android:color/darker_gray"
+                android:layout_marginTop="12dp" />
+
+            <!-- Service List -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="8dp">
+
+                <!-- Individual Service Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Member Name"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/Member_Name_live"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Shram Shakti"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Mobile No"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/mobile_no_live"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="9977858574"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Account "
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/CollectionType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Loan"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+                </LinearLayout>
+
+                <!-- More Services -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Center"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:id="@+id/Center_live"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Shram Shakti"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="Logo Design"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$2,300.00"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/black" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:visibility="gone"
+                android:background="@android:color/darker_gray"
+                android:layout_marginTop="12dp" />
+
+            <!-- Subtotal and Tax -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Subtotal"
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$10,300.00"
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Tax"
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$620.00"
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black" />
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@android:color/darker_gray"
+                android:layout_marginTop="12dp" />
+
+            <!-- Total Amount -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Amount"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black" />
+                <TextView
+                    android:id="@+id/Amount_live"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹10,920.00"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black" />
+            </LinearLayout>
+
+            <!-- Send Email Button -->
+            <Button
+                android:id="@+id/print_lyt1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Print Receipt"
+                android:visibility="visible"
+                android:background="@android:color/black"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="16dp" />
+            <Button
+                android:id="@+id/print_lyt2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Print LSO"
+                android:visibility="gone"
+                android:background="@android:color/black"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="16dp" />
+
+
+
+<!--            <LinearLayout-->
+<!--                android:id="@+id/button_lyt"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="40sp"-->
+<!--                android:gravity="center">-->
+<!--                <LinearLayout-->
+<!--                    android:id="@+id/print_lyt1"-->
+<!--                    android:layout_width="250sp"-->
+<!--                    android:layout_height="50sp"-->
+<!--                    android:layout_marginStart="10sp"-->
+<!--                    android:layout_marginEnd="10sp"-->
+<!--                    android:gravity="center"-->
+<!--                    android:visibility="gone"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:background="@drawable/next_button">-->
+<!--                    <TextView-->
+<!--                        android:id="@+id/print_user"-->
+<!--                        android:textSize="25sp"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:gravity="center"-->
+<!--                        android:drawableLeft="@drawable/baseline_print_24"-->
+<!--                        android:layout_gravity="center"-->
+<!--                        android:layout_width="200dp"-->
+<!--                        android:layout_height="52dp"-->
+<!--                        android:text="Print Receipt"/>-->
+<!--                </LinearLayout>-->
+<!--                <LinearLayout-->
+<!--                    android:id="@+id/print_lyt2"-->
+<!--                    android:layout_width="150sp"-->
+<!--                    android:layout_height="40sp"-->
+<!--                    android:layout_marginEnd="10sp"-->
+<!--                    android:gravity="center"-->
+<!--                    android:visibility="visible"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:background="@drawable/gradient">-->
+<!--                    <TextView-->
+<!--                        android:id="@+id/print_lso"-->
+<!--                        android:textSize="25sp"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:gravity="center"-->
+<!--                        android:layout_gravity="center"-->
+<!--                        android:layout_width="200dp"-->
+<!--                        android:layout_height="52dp"-->
+<!--                        android:text="Print LSO"/>-->
+<!--                </LinearLayout>-->
+<!--            </LinearLayout>-->
+
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+
+    <!--    -->
+    <!--    <RelativeLayout-->
+    <!--        android:id="@+id/maineLyt"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_below="@+id/Toolbar"-->
+    <!--        android:gravity="top|center">-->
+    <!--        <ImageView-->
+    <!--            android:id="@+id/logo"-->
+    <!--            android:layout_width="150sp"-->
+    <!--            android:layout_height="150sp"-->
+    <!--            android:layout_centerHorizontal="true"-->
+    <!--            android:layout_marginTop="15sp"-->
+    <!--            android:src="@drawable/logo" />-->
+    <!--        <TextView-->
+    <!--            android:id="@+id/date_time_live"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_below="@+id/logo"-->
+    <!--            android:textSize="18dp"-->
+    <!--            android:layout_centerHorizontal="true"-->
+    <!--            android:layout_marginTop="10sp"-->
+    <!--            android:layout_marginStart="50sp"-->
+    <!--            android:text="Date and Time"-->
+    <!--            android:textColor="@color/black"/>-->
+
+    <!--        <LinearLayout-->
+    <!--            android:id="@+id/Details"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="20sp"-->
+    <!--            android:orientation="vertical"-->
+    <!--            android:layout_below="@+id/date_time_live">-->
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/receipt_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Receipt"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:text="Receipt No :"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Receipt_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Receipt"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--            </LinearLayout>-->
+
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/Member_Name_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Member_Name"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Member Name :"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Member_Name_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Member Name"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--            </LinearLayout>-->
+
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/LSO_name_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/LSO_name"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="LSO name :"-->
+    <!--                        android:visibility="visible"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/LSO_name_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="LSO name"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--            </LinearLayout>-->
+
+
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/Mobile_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/mobile_no"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Mobile No :"-->
+    <!--                        android:visibility="visible"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/mobile_no_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Mobile No"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--            </LinearLayout>-->
+
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/Amount_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Amount"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Amount :"-->
+    <!--                        android:visibility="visible"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Amount_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Amount"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+
+    <!--            </LinearLayout>-->
+    <!--            <LinearLayout-->
+    <!--                android:id="@+id/Center_Lyt"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:orientation="horizontal"-->
+    <!--                android:layout_marginStart="10sp">-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0sp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:orientation="horizontal">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Center"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Center :"-->
+    <!--                        android:visibility="visible"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+    <!--                <LinearLayout-->
+    <!--                    android:layout_width="0dp"-->
+    <!--                    android:layout_weight="1"-->
+    <!--                    android:layout_height="match_parent">-->
+    <!--                    <TextView-->
+    <!--                        android:id="@+id/Center_live"-->
+    <!--                        android:layout_width="wrap_content"-->
+    <!--                        android:layout_height="wrap_content"-->
+    <!--                        android:layout_marginTop="10sp"-->
+    <!--                        android:textSize="20dp"-->
+    <!--                        android:text="Amount"-->
+    <!--                        android:textColor="@color/black"/>-->
+    <!--                </LinearLayout>-->
+
+    <!--            </LinearLayout>-->
+    <!--        </LinearLayout>-->
+    <!--    </RelativeLayout>-->
+    <!--    <LinearLayout-->
+    <!--        android:id="@+id/button_lyt"-->
+    <!--        android:layout_below="@+id/maineLyt"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginTop="40sp"-->
+    <!--        android:gravity="center">-->
+    <!--        <LinearLayout-->
+    <!--            android:id="@+id/print_lyt1"-->
+    <!--            android:layout_width="250sp"-->
+    <!--            android:layout_height="50sp"-->
+    <!--            android:layout_marginStart="10sp"-->
+    <!--            android:layout_marginEnd="10sp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:layout_gravity="center"-->
+    <!--            android:background="@drawable/next_button">-->
+    <!--            <TextView-->
+    <!--                android:id="@+id/print_user"-->
+    <!--                android:textSize="25sp"-->
+    <!--                android:textColor="@color/white"-->
+    <!--                android:gravity="center"-->
+    <!--                android:drawableLeft="@drawable/baseline_print_24"-->
+    <!--                android:layout_gravity="center"-->
+    <!--                android:layout_width="200dp"-->
+    <!--                android:layout_height="52dp"-->
+    <!--                android:text="Print Receipt"/>-->
+    <!--        </LinearLayout>-->
+    <!--        <LinearLayout-->
+    <!--            android:id="@+id/print_lyt2"-->
+    <!--            android:layout_width="150sp"-->
+    <!--            android:layout_height="40sp"-->
+    <!--            android:layout_marginEnd="10sp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:visibility="gone"-->
+    <!--            android:layout_gravity="center"-->
+    <!--            android:background="@drawable/gradient">-->
+    <!--            <TextView-->
+    <!--                android:id="@+id/print_lso"-->
+    <!--                android:textSize="25sp"-->
+    <!--                android:textColor="@color/white"-->
+    <!--                android:gravity="center"-->
+    <!--                android:layout_gravity="center"-->
+    <!--                android:layout_width="200dp"-->
+    <!--                android:layout_height="52dp"-->
+    <!--                android:text="Print LSO"/>-->
+    <!--        </LinearLayout>-->
+    <!--    </LinearLayout>-->
+</RelativeLayout>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activitys.MainActivity">
+
+    <!-- Toolbar -->
+    <RelativeLayout
+        android:id="@+id/Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginStart="15sp"
+            android:gravity="center"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/logout"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:layout_marginEnd="10sp"
+            android:src="@drawable/ic_logout" />
+    </RelativeLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/Toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/heading_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Search Member "
+                android:textColor="#555555"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/MemberName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20sp"
+                android:text="Member Name" />
+
+            <AutoCompleteTextView
+                android:id="@+id/searchMember"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/details_layout"
+                android:hint="Search Member Here"
+                android:padding="15dp" />
+
+            <TextView
+                android:id="@+id/mobileNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Mobile Number" />
+
+            <EditText
+                android:id="@+id/mobile_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/details_layout"
+                android:ems="10"
+                android:maxLength="10"
+                android:hint="Enter Mobile No."
+                android:inputType="phone"
+                android:padding="15dp"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/amountNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Amount" />
+
+            <EditText
+                android:id="@+id/amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/details_layout"
+                android:ems="10"
+                android:maxLength="5"
+                android:hint="Enter Amount"
+                android:inputType="number"
+                android:padding="15dp"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/selectType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Collection Type" />
+
+            <Spinner
+                android:id="@+id/select_type_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/details_layout"
+                android:padding="15dp"
+                android:textColor="#999999"
+                android:spinnerMode="dropdown" />
+
+            <TextView
+                android:id="@+id/productType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:layout_marginTop="15dp"
+                android:text="Products" />
+
+            <Spinner
+                android:id="@+id/product_type_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:visibility="gone"
+                android:background="@drawable/details_layout"
+                android:padding="15dp"
+                android:textColor="#999999"
+                android:spinnerMode="dropdown" />
+
+            <TextView
+                android:id="@+id/expenseAndFee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:layout_marginTop="15dp"
+                android:text="Expense Or Fee" />
+
+            <Spinner
+                android:id="@+id/expense_and_fee_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:visibility="gone"
+                android:background="@drawable/details_layout"
+                android:padding="15dp"
+                android:textColor="#999999"
+                android:spinnerMode="dropdown" />
+
+            <TextView
+                android:id="@+id/paymentType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Payment Mode" />
+
+            <Spinner
+                android:id="@+id/payment_type_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/details_layout"
+                android:padding="15dp"
+                android:textColor="#999999"
+                android:spinnerMode="dropdown" />
+
+            <LinearLayout
+                android:id="@+id/button_lyt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40sp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/print_lyt"
+                    android:layout_width="170sp"
+                    android:layout_height="50sp"
+                    android:layout_marginStart="10sp"
+                    android:layout_marginEnd="10sp"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:layout_gravity="center"
+                    android:background="@drawable/gradient">
+
+                    <TextView
+                        android:id="@+id/print"
+                        android:textSize="25sp"
+                        android:textColor="@color/white"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="200dp"
+                        android:layout_height="52dp"
+                        android:text="Print" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/submit_lyt"
+                    android:layout_width="250dp"
+                    android:layout_height="50dp"
+                    android:layout_marginEnd="10sp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:background="@drawable/gradient">
+
+                    <TextView
+                        android:id="@+id/submit"
+                        android:textSize="25sp"
+                        android:textColor="@color/white"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="200dp"
+                        android:layout_height="52dp"
+                        android:text="Add Transaction" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnPiarUnpair"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Pair"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
